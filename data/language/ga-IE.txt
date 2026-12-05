@@ -3869,14 +3869,14 @@ STR_7082    :Suiteáladh dearadh ráille go rathúil
 STR_7083    :Bhí dearadh ráille suiteáilte cheana féin
 STR_7084    :Roghnóir stíle talún. Cliceáil ar aon tíl ar an mapa chun an stíl chéanna a roghnú don choigeartú talún.
 STR_7085    :Ceangail le freastalaí ilimreoirí
-STR_7086    :Óstaigh freastalaí nua
-STR_7087    :Tosaigh as cnámhscéal…
-STR_7088    :Tosaigh as cluiche sábháilte…
-STR_7089    :Fógraigh freastalaí go poiblí ar an liosta freastalaí de OpenRCT2
+STR_7086    :Óstáil freastalaí nua
+STR_7087    :Tosaigh ó chnámhscéal…
+STR_7088    :Tosaigh ó chluiche sábháilte…
+STR_7089    :Fógair d’fhreastalaí go poiblí ar liosta freastalaithe OpenRCT2
 STR_7090    :Imreoirí ar líne: {BLACK}{COMMA32}
 STR_7091    :Nua
 STR_7092    :Bain
-STR_7093    :Athainmigh
-STR_7094    :Eagar ceadaithe an ghrúpa:
+STR_7093    :Athainmnigh
+STR_7094    :Cuir ceadanna an ghrúpa in eagar:
 STR_7095    :Bainistigh grúpaí:
-STR_7096    :Grupa réamhshocrú d’imreoirí nua:
+STR_7096    :Grúpa réamhshocraithe d’imreoirí nua:
