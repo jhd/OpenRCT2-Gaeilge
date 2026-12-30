@@ -2431,14 +2431,6 @@ STR_5224    :Aviso de demoler atracción
 STR_5225    :Aviso de despedir empleado
 STR_5226    :Aviso de eliminar vía
 STR_5227    :Aviso de sobrescribir partida
-STR_5228    :Interfaz Principal
-STR_5229    :Parque
-STR_5230    :Herramientas
-STR_5231    :Atracciones y visitantes
-STR_5232    :Editores
-STR_5233    :Misceláneos
-STR_5234    :Avisos
-STR_5235    :Configuraciones
 STR_5236    :Ventana
 STR_5237    :Paleta
 STR_5238    :Tema actual:
@@ -3868,3 +3860,15 @@ STR_7081    :Plata
 STR_7082    :Diseño de vía instalado con éxito
 STR_7083    :Diseño de vía ya instalado
 STR_7084    :Selector de estilo de tierra. Haz clic en cualquier casilla del mapa para seleccionar el mismo estilo para terraformar.
+STR_7085    :Unirse a un servidor multijugador
+STR_7086    :Iniciar un nuevo servidor
+STR_7087    :Iniciar desde un escenario…
+STR_7088    :Iniciar desde una partida guardada…
+STR_7089    :Anunciar el servidor públicamente en la lista de servidores de OpenRCT2
+STR_7090    :Jugadores en línea: {BLACK}{COMMA32}
+STR_7091    :Nuevo
+STR_7092    :Eliminar
+STR_7093    :Renombrar
+STR_7094    :Editar los permisos del grupo:
+STR_7095    :Administrar grupos:
+STR_7096    :Grupo por defecto para los nuevos jugadores:
